@@ -2,7 +2,7 @@
 
 [Open my portfolio website][portfolio-site]
 
-[portfolio-site]: #assignments
+[portfolio-site]: https://advancedcomputationaldesign-sdu.github.io/acd-e26-portfolio-roedhaette1/
 
 ## Overview
 
