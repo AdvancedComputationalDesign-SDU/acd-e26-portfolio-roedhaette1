@@ -4,7 +4,6 @@ I have made 2 patterns, Moire pattern, heighmaps
 I have only made the desription for Moire pattern
 ![Moiré pattern](images/fig3_moire_pattern.png)
 ![Heighmaps](images/Heightmaps.png)
-![Heighmaps topview](images/Top_view.png)
 File used to generate the moire pattern are Moire pattern.py
 
 *Algorithm and Parameters for Moire pattern*
