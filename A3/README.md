@@ -301,7 +301,7 @@ The comparison between the 1 × 1 and 3 × 2 starting grids helps demonstrate ho
 I learned that adaptive panelisation is not only about increasing the number of panels. The position and direction of each new grid line are also important because they determine how effectively the panels approximate the reference surface.
 
 My preferred final layout is the 1×1 starting grid at the 16-pass checkpoint, because it provides a largest remaining gap of 0.50, which is close to the 3×2 grid's result of 0.40, while using only 81 panels instead of 108. This offers a good balance between fit accuracy and panel count.
-![1 x 1, pass 16](<images/1 x 1, pass 0.png>)
+![1 x 1, pass 16](<images/1 x 1, pass 16.png>)
 
 
 ## AI Assistance Record
