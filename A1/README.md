@@ -4,7 +4,8 @@ I have made 2 patterns, Moire pattern, heighmaps
 I have only made the desription for Moire pattern
 ![Moiré pattern](images/fig3_moire_pattern.png)
 ![Heighmaps](images/Heightmaps.png)
-![Heighmaps topview](images/topview.png)
+![Heighmaps topview](images/Top_view.png)
+File used to generate the moire pattern are Moire pattern.py
 
 *Algorithm and Parameters for Moire pattern*
 
@@ -84,19 +85,17 @@ Figure 1. Final RGB composition created by combining two continuous sine-wave fi
 
 *Three-Value Parameter Study*
 
-Three-Value Parameter Study
+To investigate how horizontal frequency affects the Moiré pattern, I created a three-value parameter study using frequencies of 1, 5 and 10. I kept the other parameters unchanged so that the effect of horizontal frequency could be compared directly.
 
-Parameter investigated: Frequency of the second sine-wave field.
+My prediction was that increasing the frequency would increase the number of complete sine-wave cycles across the domain from 0 to 1. This would reduce the distance between the horizontal stripes and create more intersections with the vertical stripes.
 
-Values tested: 1, 5 and 10.
+The results support this prediction. At frequency 1, the horizontal wave changes slowly, so the vertical stripes are more prominent. At frequency 5, the horizontal stripes become more closely spaced and interact with the vertical stripes to produce a clearer grid-like Moiré effect. At frequency 10, the stripes are even closer together, producing a denser pattern with finer details.
 
-Common settings: The coordinate domain remains between 0 and 1, the resolution remains 96 × 96, and the random seed remains 3. The random number controlling the first sine-wave field is unchanged. The RGB multipliers also remain the same.
+I found that the higher frequency created a more complex visual interaction between the two waves. The frequency 10 result gives the densest pattern in this comparison, while frequency 5 provides a more open and easily distinguishable pattern. This demonstrates that frequency controls the spacing of the wave patterns and changes the visual structure created where the waves intersect.
 
-Prediction: I expected that increasing the frequency would produce more horizontal stripes across the composition. I also expected the interaction between the two fields to change, creating a different visual pattern.
+A further comparison can be made by increasing the grid resolution from 96 × 96 to 192 × 192. My prediction is that the overall mathematical pattern will remain the same, but the larger grid will represent it with more sample points and smoother, finer details. This would demonstrate the difference between the continuous sine-wave functions and their digital representation on a finite grid.
 
-Observations: The frequency of 1 produces one horizontal oscillations, while 5 produces more. At 10, the horizontal pattern becomes denser. The first field remains unchanged, allowing me to compare the effect of changing only the second field's frequency.
-
-![frequency_study](images/frequency_study)
+![frequency_study](images/frequency_study.png)
 *Development Record*
 
 - **Intention and prediction:**
