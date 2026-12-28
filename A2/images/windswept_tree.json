@@ -1,0 +1,25 @@
+{
+  "parameters": {
+    "start_point": [
+      0.0,
+      0.0
+    ],
+    "angle": 90,
+    "length": 70.0,
+    "max_depth": 10,
+    "seed": 67,
+    "turns": [
+      -15,
+      20
+    ],
+    "shrink": 0.8,
+    "wind_bend": 10,
+    "trunk_color": "#5a1a14",
+    "tip_color": "#e0392e",
+    "trunk_width": 5.0,
+    "background": "#6b9a47"
+  },
+  "scene_wkt": {},
+  "segments": 1023,
+  "status": "Wind-swept tree: constant bend per generation, depth-based colour and width."
+}
