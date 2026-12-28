@@ -1,8 +1,10 @@
 # Assignment 1: [Moire pattern]
 
-I have made 3 patterns, Moire pattern, heighmaps and moire pattern test black and white
+I have made 2 patterns, Moire pattern, heighmaps
 I have only made the desription for Moire pattern
-
+![Moiré pattern](images/fig3_moire_pattern.png)
+![Heighmaps](images/Heightmaps.png)
+![Heighmaps topview](images/topview.png)
 
 *Algorithm and Parameters for Moire pattern*
 
@@ -29,7 +31,6 @@ The multipliers control the maximum brightness of each channel. Since the origin
 
 
 | Setting | Your recorded value or rule |
-| --- | --- |
 Environment and execution:
 Python using NumPy for numerical calculations and Matplotlib for displaying and exporting images. The script is run from a Python environment.
 
@@ -69,15 +70,15 @@ A height mapping is not included in this version of the composition.
 
 ### Selected Square RGB Image
 markdown
-![Vertical lines](images/my_pattern.png)
+![Vertical lines](images/fig1_vertical_lines.png)
 Figure 2. First sine-wave field, producing vertical stripes.
 
-![horizontal lines](images/my_pattern.png)
+![horizontal lines](images/fig2_horizontal_lines.png)
 Figure 3. Second sine-wave field, producing horizontal stripes.
 
 ### Matching Colored Surface
 markdown
-![Moiré pattern](images/my_surface.png)
+![Moiré pattern](images/fig3_moire_pattern.png)
 Figure 1. Final RGB composition created by combining two continuous sine-wave fields. The red, green and blue channels use different mathematical relationships to produce the final colour pattern.
 
 
@@ -95,7 +96,7 @@ Prediction: I expected that increasing the frequency would produce more horizont
 
 Observations: The frequency of 1 produces one horizontal oscillations, while 5 produces more. At 10, the horizontal pattern becomes denser. The first field remains unchanged, allowing me to compare the effect of changing only the second field's frequency.
 
-
+![frequency_study](images/frequency_study)
 *Development Record*
 
 - **Intention and prediction:**
